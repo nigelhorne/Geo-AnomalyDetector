@@ -1,0 +1,160 @@
+{
+   "runs" : [
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899696.27277,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1797899694.90138,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899695.01713,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1797899695.017,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899695.26457,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/30-basics.t",
+         "start" : 1797899695.26084,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899695.47831,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/comment-spelling.t",
+         "start" : 1797899695.47799,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899695.66534,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/eof.t",
+         "start" : 1797899695.66505,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899695.85185,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/eol.t",
+         "start" : 1797899695.85154,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899696.05353,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/pod-cm.t",
+         "start" : 1797899696.05324,
+         "version" : "0.03"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Detect anomalies in geospatial coordinate datasets",
+         "dir" : "/home/runner/work/Geo-AnomalyDetector/Geo-AnomalyDetector",
+         "finish" : 1797899696.23921,
+         "name" : "Geo-AnomalyDetector",
+         "perl" : "5.40.5",
+         "run" : "t/pod.t",
+         "start" : 1797899696.23891,
+         "version" : "0.03"
+      }
+   ],
+   "summary" : {
+      "Total" : {
+         "branch" : {
+            "covered" : 12,
+            "error" : 2,
+            "percentage" : 85.7142857142857,
+            "total" : 14,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 6,
+            "error" : 4,
+            "percentage" : 60,
+            "total" : 10,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 53,
+            "percentage" : 100,
+            "total" : 53
+         },
+         "subroutine" : {
+            "covered" : 9,
+            "percentage" : 100,
+            "total" : 9
+         },
+         "total" : {
+            "covered" : 80,
+            "error" : 6,
+            "percentage" : 93.0232558139535,
+            "total" : 86,
+            "uncoverable" : 0
+         }
+      },
+      "blib/lib/Geo/AnomalyDetector.pm" : {
+         "branch" : {
+            "covered" : 12,
+            "error" : 2,
+            "percentage" : 85.7142857142857,
+            "total" : 14,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 6,
+            "error" : 4,
+            "percentage" : 60,
+            "total" : 10,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 53,
+            "percentage" : 100,
+            "total" : 53
+         },
+         "subroutine" : {
+            "covered" : 9,
+            "percentage" : 100,
+            "total" : 9
+         },
+         "total" : {
+            "covered" : 80,
+            "error" : 6,
+            "percentage" : 93.0232558139535,
+            "total" : 86,
+            "uncoverable" : 0
+         }
+      }
+   }
+}
